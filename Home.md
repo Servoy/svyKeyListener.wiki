@@ -22,6 +22,6 @@ Registers the listener on the given component to call the given callback
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
 | RuntimeComponent| element | The element to listen to. | Required|
-| Function| callback| The function will be called and passed a string, the latest value in the field | Required|
+| Function| callback| The function will be called and passed [string value, number keyCode, number altKey] | Required|
 
 **Returns** void
