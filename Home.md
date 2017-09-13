@@ -25,3 +25,7 @@ Registers the listener on the given component to call the given callback
 | Function| callback| The function will be called and passed [string value, number keyCode, number altKey] | Required|
 
 **Returns** void
+
+### example
+
+`function onKey(value, keyCode, altKeyCode){...}`
