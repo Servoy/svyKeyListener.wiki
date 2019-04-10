@@ -26,5 +26,10 @@ Registers the listener on the components which have the "keylistener" attribute 
 **Returns** void
 
 ### example
-
-`function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){...}`
+On the component(s) you want to register the listener, you need to add a "keylistener" attribute.
+![keylistener attribute](https://github.com/Servoy/svyKeyListener/blob/master/keylistener%20attribute%20example.png)
+Then, for instance in the onShow method of the form, you need to associate that callback key to a function:
+function onShow(firstShow, event) {
+	plugins.keyListener.addKeyListener('test',onKey)
+}
+function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){...}
