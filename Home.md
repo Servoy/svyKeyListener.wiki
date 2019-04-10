@@ -12,6 +12,8 @@ Table of contents
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [addKeyListener](#addkeylistener) | callbackKey:string, callback:Function, [clearCB:boolean] | | Registers the listener on the components which have the "keylistener" attribute with the given callbackKey value, to call the given callback |
+| [removeKeyListener](#removekeylistener) | callbackKey:string | boolean | Removes the listener associated to the given callback key |
+
 
 ## addkeylistener
 
@@ -25,6 +27,18 @@ Registers the listener on the components which have the "keylistener" attribute 
 | boolean| clearCB| Specifies if the previously added callback associated to this callback key should be removed. | Optional|
 
 **Returns** void
+
+## removekeylistener
+
+Removes the listener associated to the given callback key. Returns true if the listener was removed.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| string| callbackKey| The callback key. | Required|
+
+**Returns** boolean
 
 ### example
 On the component(s) you want to register the listener, you need to add a **keylistener** attribute.
