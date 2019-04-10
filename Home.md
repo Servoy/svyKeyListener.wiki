@@ -28,18 +28,6 @@ Registers the listener on the components which have the "keylistener" attribute 
 
 **Returns** void
 
-## removekeylistener
-
-Removes the listener associated to the given callback key. Returns true if the listener was removed.
-
-**Params**
-
-| Type   | Name  | Description           | Required |
-| :----- |:------| :--------------------| :---------- |
-| string| callbackKey| The callback key. | Required|
-
-**Returns** boolean
-
 ### example
 On the component(s) you want to register the listener, you need to add a **keylistener** attribute.
 Let's assume we add the **keylistener** attribute with the value **test** to be used as a callback key:
@@ -54,3 +42,15 @@ function onShow(firstShow, event) {
 
 function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){...}
 ```
+
+## removekeylistener
+
+Removes the listener associated to the given callback key. Returns true if the listener was removed.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| string| callbackKey| The callback key. | Required|
+
+**Returns** boolean
