@@ -32,9 +32,10 @@ Let's assume we add the **keylistener** attribute with the value **test** to be 
 ![keylistener attribute](https://github.com/Servoy/svyKeyListener/blob/master/keylistener%20attribute%20example.png)
 
 Then, for instance in the onShow method of the form, you need to associate that callback key to a function:
+```javascript
+function onShow(firstShow, event) {
+	plugins.keyListener.addKeyListener('test', onKey)
+}
 
-`function onShow(firstShow, event) {
-	plugins.keyListener.addKeyListener(**'test'**, **onKey**)
-}'
-
-'function **onKey**(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){...}'
+function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){...}
+```
