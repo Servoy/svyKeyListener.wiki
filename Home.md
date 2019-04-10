@@ -27,7 +27,7 @@ Registers the listener on the components which have the "keylistener" attribute 
 
 ### example
 On the component(s) you want to register the listener, you need to add a "keylistener" attribute.
-Let's assume we add the **keylistener** attribute with the value **test** to be used as a callbackKey:
+Let's assume we add the **keylistener** attribute with the value **test** to be used as a callback key:
 
 ![keylistener attribute](https://github.com/Servoy/svyKeyListener/blob/master/keylistener%20attribute%20example.png)
 
