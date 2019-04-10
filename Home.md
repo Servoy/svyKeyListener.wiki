@@ -40,7 +40,9 @@ function onShow(firstShow, event) {
 	plugins.keyListener.addKeyListener('test', onKey)
 }
 
-function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){...}
+function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){
+        application.output("The new value is "+value);
+}
 ```
 
 ## removekeylistener
@@ -54,3 +56,12 @@ Removes the listener associated to the given callback key. Returns true if the l
 | string| callbackKey| The callback key. | Required|
 
 **Returns** boolean
+
+### example
+```javascript
+function onAction(event) {
+	if (plugins.keyListener.removeKeyListener('test')) {
+           application.output("Removed the key listener associated to the callback key 'test'");
+        }
+}
+```
