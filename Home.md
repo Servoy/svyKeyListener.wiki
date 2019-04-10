@@ -11,12 +11,11 @@ Table of contents
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [addKeyListener](#addkeylistener) | element:RuntimeComponent,callback:Function | | Registers the listener on the given component to call the given callback |
+| [addKeyListener](#addkeylistener) | callbackKey:string,callback:Function | | Registers the listener on the components which have the "keylistener" attribute with the given callbackKey value, to call the given callback |
 
 ## addkeylistener
 
-Registers the listener on the given component to call the given callback
-
+Registers the listener on the components which have the "keylistener" attribute with the given callbackKey value, to call the given callback.
 **Params**
 
 | Type   | Name  | Description           | Required |
@@ -28,4 +27,4 @@ Registers the listener on the given component to call the given callback
 
 ### example
 
-`function onKey(value, keyCode, altKeyCode){...}`
+`function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){...}`
