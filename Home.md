@@ -21,7 +21,7 @@ Registers the listener on the components which have the "keylistener" attribute 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
 | RuntimeComponent| element | The element to listen to. | Required|
-| Function| callback| The function will be called and passed [string value, number keyCode, number altKey] | Required|
+| Function| callback| The function will be called and passed [string value, number keyCode, boolean altKey, boolean ctrlKey, boolean shiftKey, boolean capsLock] | Required|
 
 **Returns** void
 
