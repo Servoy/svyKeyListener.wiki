@@ -11,7 +11,7 @@ Table of contents
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [addKeyListener](#addkeylistener) | callbackKey:string,callback:Function | | Registers the listener on the components which have the "keylistener" attribute with the given callbackKey value, to call the given callback |
+| [addKeyListener](#addkeylistener) | callbackKey:string, callback:Function, [clearCB:boolean] | | Registers the listener on the components which have the "keylistener" attribute with the given callbackKey value, to call the given callback |
 
 ## addkeylistener
 
@@ -20,8 +20,9 @@ Registers the listener on the components which have the "keylistener" attribute 
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
-| RuntimeComponent| element | The element to listen to. | Required|
+| string| callbackKey| The callback key. | Required|
 | Function| callback| The function will be called and passed [string value, JSEvent event, number keyCode, boolean altKey, boolean ctrlKey, boolean shiftKey, boolean capsLock] | Required|
+| boolean| clearCB| Specifies if the previously added callback associated to this callback key should be removed. | Optional|
 
 **Returns** void
 
