@@ -25,7 +25,7 @@ Registers the listener on the components which have the "keylistener" attribute 
 | string| callbackKey| The callback key. | Required|
 | Function| callback| The function will be called and passed [string value, JSEvent event, number keyCode, boolean altKey, boolean ctrlKey, boolean shiftKey, boolean capsLock] | Required|
 | boolean| clearCB| Specifies if the previously added callback associated to this callback key should be removed. | Optional|
-| int| delay| Debouncing for callback function. The callback is fired only when the specified delay has been pass. | Optional|
+| int| delay| Debouncing for callback function. The callback is fired only when the specified delay (milliseconds) has been pass. | Optional|
 | String| regexPattern| Use this for client side restriction of the input | Optional|
 | String| regexReplacement| Use this for client side restriction of the input | Optional|
 
@@ -47,6 +47,21 @@ function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){
         application.output("The new value is "+value);
 }
 ```
+
+The behavior may be altered using optional parameters: 
+
+```javascript
+function onShow(firstShow, event) {
+        //the onKey() will be triggered after 500 ms. The 'blue' string from the input value will be replaced with 'red' string.
+	plugins.keyListener.addKeyListener('test', onKey, false, 500, 'blue', 'red');
+}
+
+function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){
+        application.output("The new value is "+value);
+}
+```
+
+
 
 ## removekeylistener
 
