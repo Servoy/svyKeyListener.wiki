@@ -25,6 +25,9 @@ Registers the listener on the components which have the "keylistener" attribute 
 | string| callbackKey| The callback key. | Required|
 | Function| callback| The function will be called and passed [string value, JSEvent event, number keyCode, boolean altKey, boolean ctrlKey, boolean shiftKey, boolean capsLock] | Required|
 | boolean| clearCB| Specifies if the previously added callback associated to this callback key should be removed. | Optional|
+| int| delay| Debouncing for callback function. The callback is fired only when the specified delay has been pass. | Optional|
+| String| regexPattern| Use this for client side restriction of the input | Optional|
+| String| regexReplacement| Use this for client side restriction of the input | Optional|
 
 **Returns** void
 
