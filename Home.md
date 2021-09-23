@@ -52,7 +52,8 @@ The behavior may be altered using optional parameters:
 
 ```javascript
 function onShow(firstShow, event) {
-        //the onKey() will be triggered after 500 ms. The 'blue' string from the input value will be replaced with 'red' string.
+        // the onKey() will be triggered after 500 ms. The 'blue' string from the input value will be 
+        // replaced with 'red' string.
 	plugins.keyListener.addKeyListener('test', onKey, false, 500, 'blue', 'red');
 }
 
