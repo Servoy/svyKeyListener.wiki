@@ -2,7 +2,7 @@ Welcome to the svyKeyListener wiki!
 
 # Introduction
 svyKeyListener is a simple service to send key strokes from the browser to a callback method executing on the server
-This allows a developer to handle keystroke events inside the servoy environment.
+This allows a developer to handle keystroke events inside the servoy environment. "keylistener" attribute of a component (from Properties view) must be used together with addKeyListener API of the service to get desired effect.
 
 Table of contents
 * [svyKeyListener API](#svykeylistener-api)
@@ -11,11 +11,11 @@ Table of contents
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [addKeyListener](#addkeylistener) | callbackKey:string, callback:Function, [clearCB:boolean] | | Registers the listener on the components which have the "keylistener" attribute with the given callbackKey value, to call the given callback |
+| [addKeyListener](#addkeylistener) | callbackKey:string, callback:Function, [clearPreviousCallback:boolean], [delay:boolean], [regexPattern:boolean], [regexReplacement:boolean] | | Registers the listener on the components which have the "keylistener" attribute with the given callbackKey value, to call the given callback |
 | [removeKeyListener](#removekeylistener) | callbackKey:string | boolean | Removes the listener associated to the given callback key |
 
 
-## addkeylistener
+## addKeyListener
 
 Registers the listener on the components which have the "keylistener" attribute with the given callbackKey value, to call the given callback.
 **Params**
@@ -26,8 +26,8 @@ Registers the listener on the components which have the "keylistener" attribute 
 | Function| callback| The function will be called and passed [string value, JSEvent event, number keyCode, boolean altKey, boolean ctrlKey, boolean shiftKey, boolean capsLock] | Required|
 | boolean| clearCB| Specifies if the previously added callback associated to this callback key should be removed. | Optional|
 | int| delay| Debouncing for callback function. The callback is fired only when the specified delay (milliseconds) has been pass.  If "delay" is not specified, a default delay of 1000 ms will be used." | Optional|
-| String| regexPattern| Use this for client side restriction of the input | Optional|
-| String| regexReplacement| Use this for client side restriction of the input | Optional|
+| String| regexPattern| Javascript regular expression string to modify current value of the component | Optional|
+| String| regexReplacement| The value that is used to replace the regular expression with in the current value of the component | Optional|
 
 **Returns** void
 
@@ -64,7 +64,7 @@ function onKey(value, event, keyCode, altKey, ctrlKey, shiftKey, capsLock){
 
 
 
-## removekeylistener
+## removeKeyListener
 
 Removes the listener associated to the given callback key. Returns true if the listener was removed.
 
